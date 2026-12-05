@@ -1669,5 +1669,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
-}
+  },
+  {
+    "recordId": "aarushg888-stryde",
+    "projectName": "Stryde",
+    "demoUrl": "https://stryde-flaw.onrender.com/",
+    "codeUrl": "https://github.com/aarushg888/Stryde",
+    "githubUsername": "aarushg888",
+    "imageSrc": "/gallery/placeholder.svg"
+  }
 ]
